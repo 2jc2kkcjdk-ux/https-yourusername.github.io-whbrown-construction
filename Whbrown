@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WHBrown Construction</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background: #1f2a36;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+      letter-spacing: 1px;
+    }
+    header p {
+      font-size: 18px;
+      margin-top: 10px;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #1f2a36;
+      margin-bottom: 15px;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .service-box {
+      border: 1px solid #ddd;
+      padding: 20px;
+      border-radius: 6px;
+    }
+    .cta {
+      background: #1f2a36;
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .cta a {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 25px;
+      background: #f4b400;
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 4px;
+    }
+    footer {
+      background: #f2f2f2;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>WHBrown Construction</h1>
+  <p>Quality Construction. Honest Work. Built to Last.</p>
+</header>
+
+<section>
+  <h2>About Us</h2>
+  <p>
+    WHBrown Construction is a professional construction company dedicated to delivering
+    reliable, high-quality workmanship. We take pride in clear communication, strong
+    project management, and results that stand the test of time.
+  </p>
+</section>
+
+<section>
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="service-box">
+      <h3>Residential Construction</h3>
+      <p>New builds, renovations, and home improvements completed with care and precision.</p>
+    </div>
+    <div class="service-box">
+      <h3>Commercial Projects</h3>
+      <p>Reliable construction services for offices, retail spaces, and commercial facilities.</p>
+    </div>
+    <div class="service-box">
+      <h3>Remodeling & Repairs</h3>
+      <p>From small repairs to full remodels, we handle projects of all sizes.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Why Choose Us</h2>
+  <ul>
+    <li>Licensed & Insured</li>
+    <li>Clear, Up-Front Estimates</li>
+    <li>Experienced & Skilled Team</li>
+    <li>Commitment to Quality & Safety</li>
+  </ul>
+</section>
+
+<div class="cta">
+  <h2>Request a Free Estimate</h2>
+  <p>Contact us today to discuss your project.</p>
+  <a href="mailto:whbrownconstruction@email.com">Email Us</a>
+</div>
+
+<footer>
+  <p>© 2026 WHBrown Construction. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
